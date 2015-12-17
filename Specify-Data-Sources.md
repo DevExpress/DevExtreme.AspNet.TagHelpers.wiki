@@ -32,7 +32,7 @@ for [JSONP](https://en.wikipedia.org/wiki/JSONP).
 <datasource controller="Northwind" load-action="Products" ... />
 ```
 
-This option allows to implement full CRUD data sources for any `IEnumerable` / `IQueryable` data. Refer to the [Connect to Data Using Entity Framework 7](#) tutorial for more information.
+This option allows to implement full CRUD data sources for any `IEnumerable` / `IQueryable` data. Refer to the [[Connect to Data Using Entity Framework 7]] tutorial for more information.
 
 Supported attributes:
 
