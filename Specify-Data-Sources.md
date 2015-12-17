@@ -70,4 +70,4 @@ The `dxPivotGrid` widget (`<dx-pivot-grid>` tag) uses a special extended data so
 
 ## Custom Data Sources
 
-To implement any custom client-side data-binding logic, use techniques described in the [Fallback to JavaScript/jQuery](#) and [Custom Sources](http://js.devexpress.com/Documentation/Guide/Data_Layer/Data_Source_Examples) articles.
+To implement any custom client-side data-binding logic, use techniques described in the [[Use JavaScript with TagHelpers (Event Handlers, Templates, etc)]] and [Custom Sources](http://js.devexpress.com/Documentation/Guide/Data_Layer/Data_Source_Examples) articles.
