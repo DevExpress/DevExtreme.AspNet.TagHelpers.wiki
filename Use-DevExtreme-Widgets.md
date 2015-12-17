@@ -18,6 +18,6 @@ A complete documentation for each widget is available online at http://js.devexp
 
 ## See Also
 
-* [Specify Data Sources](#)
-* [Use JavaScript with TagHelpers](#)
+* [[Specify Data Sources]]
+* [[Use JavaScript with TagHelpers (Event Handlers, Templates, etc)]]
 
