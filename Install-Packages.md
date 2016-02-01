@@ -5,7 +5,7 @@ Use the "Manage Bower Packages..." window in Visual Studio or edit the **bower.j
 
     "dependencies": {
         . . .
-        "devextreme": "~15.2.4",
+        "devextreme": "15.2.5",
         "devextreme-aspnet-data": "~1.0.0"
     }
     
@@ -18,8 +18,14 @@ Use the "Manage NuGet Packages..." window in Visual Studio or edit the **projest
 
     "dependencies": {
         . . .
-        "DevExtreme.AspNet.TagHelpers": "15.2.4-rc1-*"
+        "DevExtreme.AspNet.TagHelpers": "15.2.5-rc1-*"
     }
+
+---
+
+**NOTE:** Make sure to use matching versions of NuGet and Bower packages.
+
+---
 
 ## Add JavaScript and CSS References to Razor Layout
 		
