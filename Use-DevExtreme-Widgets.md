@@ -10,7 +10,7 @@ Example:
 
 For most tags and attributes, Razor IntelliSense displays tooltips with type information and a short summary text:
 
-![code](http://i.imgur.com/ErFFlC2.png)
+![code](https://raw.githubusercontent.com/DevExpress/DevExtreme.AspNet.TagHelpers/assets/rc2/intellisense.png)
 
 A complete documentation for each widget is available online at http://js.devexpress.com/Documentation/ApiReference.
 

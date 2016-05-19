@@ -1,29 +1,44 @@
+## Start With a New ASP.NET Core Web Application
 
-## Bower (DevExtreme Libraries)
+Ensure that [.NET Core SDK and Tools are installed](https://www.microsoft.com/net/core).
+
+In Visual Studio 2015, use the "ASP.NET Core Web Application" project template:
+
+![](https://raw.githubusercontent.com/DevExpress/DevExtreme.AspNet.TagHelpers/assets/rc2/vs-new-project.png)
+
+Next, in the "Select a template" dialog, choose "Web Application".
+
+## Install DevExtreme Libraries (bower)
 
 Use the "Manage Bower Packages..." window in Visual Studio or edit the **bower.json** file manually:
 
-    "dependencies": {
-        . . .
-        "devextreme": "15.2.5",
-        "devextreme-aspnet-data": "~1.0.0"
-    }
+```json
+"dependencies": {
+    . . .
+    "devextreme": "~15.2.9",
+    "devextreme-aspnet-data": "~1.0.0-rc2"
+}
+```
     
 `devextreme` - contains DevExtreme libraries (scripts, styles, images)  
-`devextreme-aspnet-data` - a little helper library required for data-binding
+`devextreme-aspnet-data` - a helper libraryfor data operations
 
-## NuGet (TagHelpers Package)
+**NOTE.** In Microsoft .NET Core Tools (Preview 1), bower search functionality may not work.
+
+**NOTE.** If the bower.json file is missing from the Solution Explorer window, click the "Show All Files" button in the toolbar.  
+
+## Install the TagHelpers NuGet Package
 	
 Use the "Manage NuGet Packages..." window in Visual Studio or edit the **projest.json** file manually:
 
     "dependencies": {
         . . .
-        "DevExtreme.AspNet.TagHelpers": "15.2.5-rc1-*"
+        "DevExtreme.AspNet.TagHelpers": "15.2.9-rc2-*"
     }
 
 ---
 
-**NOTE:** Make sure to use matching versions of NuGet and Bower packages.
+**NOTE.** Make sure to use matching versions of NuGet and Bower packages.
 
 ---
 
@@ -52,5 +67,5 @@ Add the following lines to the **~/Views/_ViewImports.cshtml** file:
 	
 ```c#
 @using DevExtreme.AspNet.TagHelpers
-@addTagHelper "*, DevExtreme.AspNet.TagHelpers"
+@addTagHelper *, DevExtreme.AspNet.TagHelpers
 ```

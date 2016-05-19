@@ -2,7 +2,7 @@
 
 Use the `<datasource>` tag to connect a data-driven widget (such as `dxDataGrid` or `dxChart`) to a data source.
 
-There are currently three main data-binding options:
+There are currently three main data-binding options available:
 
 ### 1. Inline Data ('items' attribute), Read-only
 
@@ -12,19 +12,17 @@ There are currently three main data-binding options:
 
 The specified collection is serialized into JSON and written to the page markup.
 
-### 2. JSON data from an URL ('url' attribute), Read-only
+### 2. JSON data from an URL ('url' attribute), Read-only:
 
 ```xml
 <datasource url="http://example.com/data.json" />
 ```
 
-or
+or, for [JSONP](https://en.wikipedia.org/wiki/JSONP):
 
 ```xml
 <datasource url="http://example.com/data.js?callback=?" />
 ```
-
-for [JSONP](https://en.wikipedia.org/wiki/JSONP).
 
 ### 3. RESTful Controller
 
@@ -32,7 +30,7 @@ for [JSONP](https://en.wikipedia.org/wiki/JSONP).
 <datasource controller="Northwind" load-action="Products" ... />
 ```
 
-This option allows to implement full CRUD data sources for any `IEnumerable` / `IQueryable` data. Refer to the [[Connect to Data Using Entity Framework 7]] tutorial for more information.
+This option allows to implement full CRUD data sources for any `IEnumerable` / `IQueryable` data. Refer to the [[Connect to Data Using Entity Framework Core]] tutorial for more information.
 
 Supported attributes:
 
@@ -54,7 +52,7 @@ Supported attributes:
 
 ## Primary Key
 
-Primary key fields are specified via the `key` attribute. Both simple and compound keys are supported:
+Primary key fields are specified via the `key` attribute. Simple and compound keys are supported:
 
 ```xml
 <datasource key="ProductID" />
@@ -70,4 +68,4 @@ The `dxPivotGrid` widget (`<dx-pivot-grid>` tag) uses a special extended data so
 
 ## Custom Data Sources
 
-To implement any custom client-side data-binding logic, use techniques described in the [[Use JavaScript with TagHelpers (Event Handlers, Templates, etc)]] and [Custom Sources](http://js.devexpress.com/Documentation/Guide/Data_Layer/Data_Source_Examples) articles.
+To implement any custom client-side data-binding logic, use techniques described in the [[Use JavaScript with TagHelpers (Event Handlers, Templates, etc)]] and [Custom Sources](http://js.devexpress.com/Documentation/Guide/Data_Layer/Data_Source_Examples/#Custom_Sources) articles.

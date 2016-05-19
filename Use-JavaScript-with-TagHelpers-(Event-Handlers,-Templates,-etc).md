@@ -14,9 +14,9 @@ To handle client-side events, specify DOM templates, customize widget configurat
 </dx-widget>
 ```
 
-The contents of this script are rendered into the [jQuery Ready](https://api.jquery.com/ready/) scope, so it doesn't pollute the global namespace.
+The content of this script is rendered into the [jQuery Ready](https://api.jquery.com/ready/) scope and doesn't pollute the global namespace.
 
-Below are some examples:
+Here are some examples:
 
 ## Adding Event Handlers
 
@@ -49,7 +49,7 @@ Currently, TagHelpers cannot be used to define nested widgets. To use templates,
 
 ## Customize Widget Configuration
 
-The `options` variable holding the widget configuration is available withing each inner script block:
+The `options` variable holding the widget configuration is available within each inner script block:
 
 ```html
 <dx-widget>
