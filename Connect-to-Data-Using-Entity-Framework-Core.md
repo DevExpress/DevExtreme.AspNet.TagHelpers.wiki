@@ -75,7 +75,7 @@ For example, the following code is enough to expose the `Orders` collection for 
 ```c#
 [HttpGet]
 public IActionResult Orders([DataSourceLoadOptions] DataSourceLoadOptions loadOptions) {
-    return DataSourceLoadResult.Create(_nwind.Orders, loadOptions);
+    return DataSourceLoader.Load(_nwind.Orders, loadOptions);
 }
 ```
 
