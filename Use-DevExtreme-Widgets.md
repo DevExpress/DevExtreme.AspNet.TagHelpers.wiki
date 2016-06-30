@@ -12,7 +12,7 @@ For most tags and attributes, Razor IntelliSense displays tooltips with type inf
 
 ![code](https://raw.githubusercontent.com/DevExpress/DevExtreme.AspNet.TagHelpers/assets/rc2/intellisense.png)
 
-A complete documentation for each widget is available online at http://js.devexpress.com/Documentation/ApiReference.
+A complete documentation for each widget is available online at [http://js.devexpress.com/Documentation/ApiReference/UI_Widgets/](http://js.devexpress.com/Documentation/ApiReference/UI_Widgets/?version=15_2).
 
 **NOTE.** There are few special cases when properties in the client-side API utilize the dynamic nature of JavaScript and accept values of different types. Such attributes have neutral CLR types (`object`, `IEnumerable`, etc). 
 

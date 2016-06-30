@@ -15,25 +15,39 @@ Use the "Manage Bower Packages..." window in Visual Studio or edit the **bower.j
 ```json
 "dependencies": {
     . . .
-    "devextreme": "~15.2.9",
-    "devextreme-aspnet-data": "~1.0.0-rc2"
+    "devextreme": "~15.2.10",
+    "devextreme-aspnet-data": "~1.0.0"
 }
 ```
     
 `devextreme` - contains DevExtreme libraries (scripts, styles, images)  
 `devextreme-aspnet-data` - a helper libraryfor data operations
 
-**NOTE.** In Microsoft .NET Core Tools (Preview 1), bower search functionality may not work.
+**NOTE.** In Microsoft .NET Core Tools (Preview 2), bower search functionality may not work ([GitHub issue](https://github.com/aspnet/Tooling/issues/506)).
 
 **NOTE.** If the bower.json file is missing from the Solution Explorer window, click the "Show All Files" button in the toolbar.  
 
-## Install the TagHelpers NuGet Package
+## Prevent compilation errors caused by globalize 0.1
+
+The globalize 0.1 package (required by DevExtreme 15.x) contains some C# files which may interfere with the .NET Core build process (see [issue #28](https://github.com/DevExpress/DevExtreme.AspNet.TagHelpers/issues/28)).
+
+To resolve it, exclude the wwwroot/lib folder from compilation. Add these changes to project.json:
+
+```json
+"buildOptions": {
+    "compile": {
+        "exclude": [ "wwwroot/lib" ]
+    }
+}
+``` 
+
+## Install the 'DevExtreme.AspNet.TagHelpers' NuGet Package
 	
 Use the "Manage NuGet Packages..." window in Visual Studio or edit the **projest.json** file manually:
 
     "dependencies": {
         . . .
-        "DevExtreme.AspNet.TagHelpers": "15.2.9-rc2-*"
+        "DevExtreme.AspNet.TagHelpers": "15.2.10"
     }
 
 ---
@@ -59,7 +73,7 @@ Add the following lines to the layout view (typically **~/Views/Shared/_Layout.c
 Read more about the ~/lib directory and managing client-side dependencies with Gulp in the Scott Hanselman's article
 [Control how your bower packages are installed with a gulpfile in ASP.NET 5](http://www.hanselman.com/blog/ControlHowYourBowerPackagesAreInstalledWithAGulpfileInASPNET5.aspx)
 
-For a complete description of available JavaScript and CSS files, refer to the [DevExtreme Packages](http://js.devexpress.com/Documentation/Guide/Common/DevExtreme_Packages) article.	 	
+For a complete description of available JavaScript and CSS files, refer to the [DevExtreme Packages](http://js.devexpress.com/Documentation/Guide/Common/DevExtreme_Packages/?version=15_2&approach=jQuery) article.	 	
 	
 ## Register DevExtreme TagHelpers Assembly and Namespace
 

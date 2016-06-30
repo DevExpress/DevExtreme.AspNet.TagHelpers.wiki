@@ -5,21 +5,17 @@ To use Entity Framework Core with SQL Server and scaffolding, make sure that the
 ```json
 {
     "dependencies": {
-        "Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore": "1.0.0-rc2-final",
-        "Microsoft.EntityFrameworkCore.SqlServer": "1.0.0-rc2-final",
+        "Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore": "1.0.0",
+        "Microsoft.EntityFrameworkCore.SqlServer": "1.0.0",
+        "Microsoft.EntityFrameworkCore.SqlServer.Design": "1.0.0",
         "Microsoft.EntityFrameworkCore.Tools": {
-            "version": "1.0.0-preview1-final",
+            "version": "1.0.0-preview2-final",
             "type": "build"
         }
     },
 
     "tools": {
-        "Microsoft.EntityFrameworkCore.Tools": {
-            "version": "1.0.0-preview1-final",
-            "imports": [
-                "portable-net45"
-            ]
-        }
+        "Microsoft.EntityFrameworkCore.Tools": "1.0.0-preview2-final"
     }
 }
 ```
@@ -34,7 +30,7 @@ Substitute `CONNECTION_STRING`, `PROVIDER`, `CONTEXT_CLASS`, `OUTPUT_DIR` placeh
 
 For example, the command below generates a model for the well-known [Northwind database](https://northwinddatabase.codeplex.com) running on a local SQL Server Express instance:
 
-    dotnet ef dbcontext scaffold "Data Source=.\SQLEXPRESS; Initial Catalog=NORTHWND; Integrated security=True" EntityFramework.MicrosoftSqlServer -a -c NorthwindContext -o Models\Northwind
+    dotnet ef dbcontext scaffold "Data Source=.\SQLEXPRESS; Initial Catalog=NORTHWND; Integrated security=True" Microsoft.EntityFrameworkCore.SqlServer -a -c NorthwindContext -o Models\Northwind
 
 New files should appear in the Models\Northwind directory.
 
@@ -74,12 +70,10 @@ For example, the following code is enough to expose the `Orders` collection for 
 
 ```c#
 [HttpGet]
-public object Orders([DataSourceLoadOptions] DataSourceLoadOptions loadOptions) {
+public object Orders(DataSourceLoadOptions loadOptions) {
     return DataSourceLoader.Load(_nwind.Orders, loadOptions);
 }
 ```
-
-**NOTE.** The `[DataSourceLoadOptions]` attribute is used as a temporary workaround for [an issue in MVC6 RC2](https://github.com/aspnet/Mvc/issues/4652). It will not be needed when the fix is released.
 
 ## Full CRUD
 
