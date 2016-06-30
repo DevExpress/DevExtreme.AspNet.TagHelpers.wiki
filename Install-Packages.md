@@ -21,7 +21,7 @@ Use the "Manage Bower Packages..." window in Visual Studio or edit the **bower.j
 ```
     
 `devextreme` - contains DevExtreme libraries (scripts, styles, images)  
-`devextreme-aspnet-data` - a helper libraryfor data operations
+`devextreme-aspnet-data` - a helper library for data operations
 
 **NOTE.** In Microsoft .NET Core Tools (Preview 2), bower search functionality may not work ([GitHub issue](https://github.com/aspnet/Tooling/issues/506)).
 
