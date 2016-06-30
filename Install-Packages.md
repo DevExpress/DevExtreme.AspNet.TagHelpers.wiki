@@ -75,7 +75,7 @@ Read more about the ~/lib directory and managing client-side dependencies with G
 
 For a complete description of available JavaScript and CSS files, refer to the [DevExtreme Packages](http://js.devexpress.com/Documentation/Guide/Common/DevExtreme_Packages/?version=15_2&approach=jQuery) article.	 	
 	
-## Register DevExtreme TagHelpers Assembly and Namespace
+## Register DevExtreme ASP.NET Core Tag Helpers Assembly and Namespace
 
 Add the following lines to the **~/Views/_ViewImports.cshtml** file:
 	

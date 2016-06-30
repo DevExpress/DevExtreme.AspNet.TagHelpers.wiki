@@ -64,7 +64,7 @@ public class NorthwindController : Controller {
 
 **NOTE.** The use of [Dependency Injection](https://docs.asp.net/en/latest/fundamentals/dependency-injection.html) is not only convenient but also guarantees proper lifetime of objects.
 
-DevExtreme TagHelpers take advantage of the [DevExtreme.AspNet.Data library](https://www.nuget.org/packages/DevExtreme.AspNet.Data/) which makes possible creating RESTful data end-points compatible with DevExtreme widgets, literally with a single line of code.
+DevExtreme ASP.NET Core Tag Helpers take advantage of the [DevExtreme.AspNet.Data library](https://www.nuget.org/packages/DevExtreme.AspNet.Data/) which makes possible creating RESTful data end-points compatible with DevExtreme widgets, literally with a single line of code.
 
 For example, the following code is enough to expose the `Orders` collection for read-only access:
 

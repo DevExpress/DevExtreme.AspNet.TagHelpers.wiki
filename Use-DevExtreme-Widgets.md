@@ -19,5 +19,5 @@ A complete documentation for each widget is available online at [http://js.devex
 ## See Also
 
 * [[Specify Data Sources]]
-* [[Use JavaScript with TagHelpers (Event Handlers, Templates, etc)]]
+* [[Use JavaScript with Tag Helpers (Event Handlers, Templates, etc)]]
 

@@ -32,7 +32,7 @@ Here are some examples:
 
 ## Using Templates
 
-Currently, TagHelpers cannot be used to define nested widgets. To use templates, fallback to the JavaScript API:
+Currently, DevExtreme ASP.NET Core Tag Helpers cannot be used to define nested widgets. To use templates, fallback to the JavaScript API:
 
 ```html
 <dx-data-grid>
