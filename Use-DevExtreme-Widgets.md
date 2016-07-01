@@ -4,7 +4,7 @@ Example:
 
 ```xml
 <dx-data-grid column-auto-width="true">
-    <column datafield="Name" />
+    <column datafield="name" />
 </dx-data-grid>
 ```
 
