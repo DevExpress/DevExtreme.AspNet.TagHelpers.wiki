@@ -136,7 +136,7 @@ Use the `<datasource>` tag to specify controller and action names, and the prima
 ```xml
 <dx-data-grid>
     <datasource controller="Northwind" load-action="Orders" 
-                key="OrderID" 
+                key="orderID" 
                 insert-action="InsertOrder" 
                 update-action="UpdateOrder" 
                 delete-action="DeleteOrder" />    
