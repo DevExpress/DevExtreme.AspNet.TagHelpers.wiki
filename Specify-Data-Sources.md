@@ -46,7 +46,7 @@ Supported attributes:
             insert-method="POST"
             delete-method="DELETE"
 
-            key="ItemID"
+            key="itemID"
             on-before-send="function(operation, ajaxSettings) {  }" />
 ```
 
@@ -55,11 +55,11 @@ Supported attributes:
 Primary key fields are specified via the `key` attribute. Simple and compound keys are supported:
 
 ```xml
-<datasource key="ProductID" />
+<datasource key="productID" />
 ```
 
 ```xml
-<datasource key="OrderID, ProductID">
+<datasource key="orderID, productID">
 ```
 
 ## Pivot Grid Data Source
