@@ -15,7 +15,7 @@ Use the "Manage Bower Packages..." window in Visual Studio or edit the **bower.j
 ```json
 "dependencies": {
     . . .
-    "devextreme": "~15.2.10",
+    "devextreme": "~15.2.11",
     "devextreme-aspnet-data": "~1.0.0"
 }
 ```
@@ -47,7 +47,7 @@ Use the "Manage NuGet Packages..." window in Visual Studio or edit the **projest
 
     "dependencies": {
         . . .
-        "DevExtreme.AspNet.TagHelpers": "15.2.10"
+        "DevExtreme.AspNet.TagHelpers": "15.2.11"
     }
 
 ---
